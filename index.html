@@ -1,0 +1,50 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Live weather dashboard">
+    <title>Weather Dashboard</title>
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Weather Dashboard</h1>
+        <p>Check the current weather in your city</p>
+    </header>
+
+    <main>
+        <section class="search-section">
+            <h2>Search Your City</h2>
+
+            <form id="weatherForm">
+                <input
+                    type="text"
+                    id="cityInput"
+                    placeholder="Enter city name"
+                    required
+                >
+                <button type="submit">Search</button>
+            </form>
+
+            <p id="message" role="status"></p>
+        </section>
+
+        <section class="weather-section">
+            <h2>Weather Details</h2>
+
+            <div id="weatherResult">
+                <p>Search for a city to see its weather.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Weather Dashboard</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
